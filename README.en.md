@@ -4,7 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-1f6b58?style=flat-square)](./LICENSE)
 ![Lighthouse ready](https://img.shields.io/badge/Lighthouse-ready-16a34a?style=flat-square)
-![RTL-first](https://img.shields.io/badge/RTL-first-1f6b58?style=flat-square)
+![Static-first](https://img.shields.io/badge/Static--first-102a2b?style=flat-square)
+[![الإصدار](https://img.shields.io/github/v/release/almahers/astroarabia?style=flat-square&color=1f6b58)](https://github.com/almahers/astroarabia/releases)
+![تحديث شهري](https://img.shields.io/badge/updates-monthly-16a34a?style=flat-square)
 ![Minimal JS](https://img.shields.io/badge/Minimal-JS-102a2b?style=flat-square)
 
 <img src="./public/astroarabia-preview-en.png" alt="AstroArabia English interface preview" width="1147" />

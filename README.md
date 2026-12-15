@@ -11,7 +11,7 @@
 
 <img src="./public/astroarabia-preview-ar.png" alt="معاينة واجهة AstroArabia العربية" width="1143" />
 
-> [شاهد الديمو الحي](https://astroarabia.pages.dev) — يتحدث تلقائياً من فرع `main`.
+> [شاهد الديمو الحي](https://astroarabia.afdl3.com) — نسخة مرآة تتحدث مع كل إصدار؛ والأصل على [astroarabia.pages.dev](https://astroarabia.pages.dev) (يتحدث تلقائياً من فرع `main`).
 
 ثيم (Theme) Astro عربي مفتوح المصدر، مصمم للمجتمع التقني السعودي. يوفر نقطة بداية سريعة وواضحة للشركات والمنتجات الرقمية والمشاريع الشخصية، مع RTL أصيل وأقل قدر ممكن من JavaScript.
 

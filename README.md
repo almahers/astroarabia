@@ -55,17 +55,17 @@ npm run dev
 
 | المجال       | الأداة أو المكتبة                        | النسخة             |
 | ------------ | ---------------------------------------- | ------------------ |
-| الأساس       | Astro                                    | `7.2.9`            |
-| البناء       | Vite                                     | `8.2.2`            |
-| التصميم      | Tailwind CSS و`@tailwindcss/vite`        | `4.3.3`            |
+| الأساس       | Astro                                    | `7.5.8`            |
+| البناء       | Vite                                     | `8.4.6`            |
+| التصميم      | Tailwind CSS و`@tailwindcss/vite`        | `4.3.5`            |
 | الأنواع      | TypeScript                               | `6.0.3`            |
-| التحقق       | `@astrojs/check`                         | `0.9.10`           |
-| الجودة       | ESLint و`eslint-plugin-astro`            | `10.9.1` / `1.7.0` |
-| التنسيق      | Prettier و`prettier-plugin-astro`        | `3.9.6` / `0.14.1` |
-| SEO          | `@astrojs/sitemap`                       | `3.7.3`            |
+| التحقق       | `@astrojs/check`                         | `0.9.12`           |
+| الجودة       | ESLint و`eslint-plugin-astro`            | `10.17.0` / `1.7.0` |
+| التنسيق      | Prettier و`prettier-plugin-astro`        | `3.10.3` / `0.14.1` |
+| SEO          | `@astrojs/sitemap`                       | `3.7.8`            |
 | المحتوى      | `astro-toc-smol`                         | `0.4.4`            |
 | الواجهة      | CVA و`clsx`                              | `0.7.1` / `2.1.1`  |
-| الخطوط       | Alexandria وIBM Plex Sans Arabic         | `5.3.0`  |
+| الخطوط       | Alexandria وIBM Plex Sans Arabic         | `5.3.1`  |
 | المشاركة     | `astro-social-share`                     | `2.2.0`            |
 
 ## أبرز هيكلة المشروع

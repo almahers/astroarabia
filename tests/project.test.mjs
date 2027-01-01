@@ -141,8 +141,8 @@ test('both README files document the current theme starter and developer toolcha
   for (const readme of [arabicReadme, englishReadme]) {
     assert.match(readme, /--template almahers\/astroarabia/);
     assert.match(readme, /22\.12\.0/);
-    assert.match(readme, /7\.2\.9/);
-    assert.match(readme, /4\.3\.3/);
+    assert.match(readme, /7\.5\.8/);
+    assert.match(readme, /4\.3\.5/);
     assert.match(readme, /format:check/);
   }
   assert.match(arabicReadme, /ثيم \(Theme\)/);

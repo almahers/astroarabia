@@ -47,17 +47,17 @@ The following are the lockfile-resolved versions at the last project audit. Upda
 
 | Area           | Package or tool                             | Version            |
 | -------------- | ------------------------------------------- | ------------------ |
-| Framework      | Astro                                       | `7.2.9`            |
-| Build          | Vite                                        | `8.2.2`            |
-| Styling        | Tailwind CSS and `@tailwindcss/vite`        | `4.3.3`            |
+| Framework      | Astro                                       | `7.5.8`            |
+| Build          | Vite                                        | `8.4.6`            |
+| Styling        | Tailwind CSS and `@tailwindcss/vite`        | `4.3.5`            |
 | Types          | TypeScript                                  | `6.0.3`            |
-| Validation     | `@astrojs/check`                            | `0.9.10`           |
-| Linting        | ESLint and `eslint-plugin-astro`            | `10.9.1` / `1.7.0` |
-| Formatting     | Prettier and `prettier-plugin-astro`        | `3.9.6` / `0.14.1` |
-| SEO            | `@astrojs/sitemap`                          | `3.7.3`            |
+| Validation     | `@astrojs/check`                            | `0.9.12`           |
+| Linting        | ESLint and `eslint-plugin-astro`            | `10.17.0` / `1.7.0` |
+| Formatting     | Prettier and `prettier-plugin-astro`        | `3.10.3` / `0.14.1` |
+| SEO            | `@astrojs/sitemap`                          | `3.7.8`            |
 | Content        | `astro-toc-smol`                            | `0.4.4`            |
 | UI utilities   | CVA and `clsx`                              | `0.7.1` / `2.1.1`  |
-| Fonts          | Alexandria and IBM Plex Sans Arabic         | `5.3.0`  |
+| Fonts          | Alexandria and IBM Plex Sans Arabic         | `5.3.1`  |
 | Sharing        | `astro-social-share`                        | `2.2.0`            |
 
 ## Key Project Structure
